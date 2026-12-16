@@ -1,0 +1,37 @@
+Recharge Plan Flowchart Trace
+
+Plan details:
+Plan A - Basic: ₹99, 28 days, 1 GB/day
+Plan B - Smart: ₹149, 28 days, 2 GB/day
+Plan C - Max: ₹249, 56 days, 3 GB/day
+
+Test Case 1
+Input: 1.5 GB per day for 28 days
+Flowchart boxes visited, in order:
+1. Start
+2. Display available plans
+3. Input daily data need (GB)
+4. Input days needed
+5. Does Plan A fit?
+6. Does Plan B fit?
+7. Select Plan B
+8. Display selected plan details
+9. End
+
+Result: Plan B - Smart, ₹149, 28 days, 2 GB/day.
+
+Test Case 2
+Input: 10 GB per day for 28 days
+Flowchart boxes visited, in order:
+1. Start
+2. Display available plans
+3. Input daily data need (GB)
+4. Input days needed
+5. Does Plan A fit?
+6. Does Plan B fit?
+7. Does Plan C fit?
+8. No plan fits
+9. Display no matching plan
+10. End
+
+Result: No available plan fits the requirement.

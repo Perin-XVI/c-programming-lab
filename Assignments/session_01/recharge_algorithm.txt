@@ -1,0 +1,20 @@
+Mobile Recharge Plan Selection Algorithm
+
+Available plans:
+Plan A - Basic: ₹99, validity 28 days, data 1 GB per day
+Plan B - Smart: ₹149, validity 28 days, data 2 GB per day
+Plan C - Max: ₹249, validity 56 days, data 3 GB per day
+
+1. START the program.
+2. DISPLAY the three available recharge plans.
+3. INPUT the user's daily data need in GB.
+4. INPUT the number of days the user needs the plan.
+5. IF the daily need is less than or equal to 1 GB AND the days needed are less than or equal to 28, SELECT Plan A.
+6. ELSE IF the daily need is less than or equal to 2 GB AND the days needed are less than or equal to 28, SELECT Plan B.
+7. ELSE IF the daily need is less than or equal to 3 GB AND the days needed are less than or equal to 56, SELECT Plan C.
+8. ELSE, DISPLAY "No available plan fits your requirement."
+9. IF a plan was selected, DISPLAY its name, price, validity, and daily data.
+10. ELSE, DISPLAY "Please change your data need or validity requirement."
+11. END the program.
+
+Note: The plans are checked from lowest to highest price, so the first matching plan is the cheapest plan that fits.
